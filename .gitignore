@@ -1,0 +1,23 @@
+# Build output
+build/
+dist/
+*.class
+*.jar
+
+# NetBeans
+nbproject/private/
+.nbattrs
+
+# Ruby documentation cache
+.yardoc/
+doc/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
