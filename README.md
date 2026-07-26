@@ -1,5 +1,10 @@
 # irrgarten
 
+![java](https://img.shields.io/badge/java-17-007396)
+![ruby](https://img.shields.io/badge/ruby-3.2-CC342D)
+[![build](https://img.shields.io/github/actions/workflow/status/Ismael-Sallami/irrgarten/ci.yml?branch=main&logo=github&label=build)](https://github.com/Ismael-Sallami/irrgarten/actions/workflows/ci.yml)
+![license](https://img.shields.io/badge/license-MIT-4c1)
+
 A turn-based dungeon game, built twice: once in Java and once in Ruby, from the same
 class design.
 

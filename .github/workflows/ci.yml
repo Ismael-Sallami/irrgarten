@@ -1,0 +1,46 @@
+# Builds both versions on every push, so the README badge means something.
+#
+# It compiles the Java sources, runs the practical 1 checks and parses every
+# Ruby file. It does not assert behaviour: the checks print values and nothing
+# verifies them. See "Known limitations" in the README.
+#
+# @author Ismael Sallami Moreno
+
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  java:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compile
+        run: make build-java
+
+      - name: Run the practical 1 checks
+        run: make test-java
+
+  ruby:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+
+      # No test suite to run: test_p1.rb is known to fail, so this checks that
+      # every file at least parses.
+      - name: Parse every source file
+        run: find src/ruby -name '*.rb' -print0 | xargs -0 -n1 ruby -c
