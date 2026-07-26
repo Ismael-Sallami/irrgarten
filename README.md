@@ -84,11 +84,17 @@ game hands out a flat snapshot of the board, the players, the monsters and the l
 ```
 src/java/irrgarten/       Java version: model, controller, text UI and Swing UI
 src/ruby/irrgarten/       Ruby version: same model, text UI only
-docs/diagramas/           class diagrams from practical 4
-docs/entregas/            the five incremental practicals, as delivered
-docs/variantes/           alternative builds kept for exam practice
+docs/diagrams/            class diagrams handed in for practical 4
+docs/assignment/          the exam brief
+docs/variants/            alternative builds kept for exam practice, see its README
 Makefile                  build and run, both languages
 ```
+
+The four earlier practicals (P1 to P4) are **not** in the tree. They were delivered as zip
+archives holding mostly generated Javadoc, `.class` files and NetBeans project files, and
+their sources are superseded by `src/`. They are attached to the
+[`v1.0` release](https://github.com/Ismael-Sallami/irrgarten/releases/tag/v1.0) instead, so
+the record is kept without carrying 8 MB of build output in every clone.
 
 ## Requirements
 
@@ -137,9 +143,8 @@ nRows: 7, nCols: 7, exitRow: 6, exitCol: 6
 
 The Java build shows the same board in a Swing window.
 
-The class diagrams handed in for practical 4 are in
-[`docs/diagramas/`](docs/diagramas): `DC-P4-1.pdf` is the full diagram, `P4-1.pdf` the
-written design notes.
+The class diagrams handed in for practical 4 are in [`docs/diagrams/`](docs/diagrams):
+`DC-P4-1.pdf` is the full diagram and `P4-1.pdf` the written design notes.
 
 ## What I learned
 
