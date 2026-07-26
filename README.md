@@ -89,11 +89,29 @@ game hands out a flat snapshot of the board, the players, the monsters and the l
 ```
 src/java/irrgarten/       Java version: model, controller, text UI and Swing UI
 src/ruby/irrgarten/       Ruby version: same model, text UI only
+src/exercises/            62 theory exercises from the problem sets, Java and Ruby
 docs/diagrams/            class diagrams handed in for practical 4
 docs/assignment/          the exam brief
+docs/latex/               the theory write-ups src/exercises is generated from
+docs/notes/               two worked explanations written alongside them
 docs/variants/            alternative builds kept for exam practice, see its README
+tools/                    the extractor
 Makefile                  build and run, both languages
 ```
+
+`src/exercises/` is the other half of the course. The game is the project; the problem sets
+are where the design ideas were worked out first:
+
+| Folder | Files | Topic |
+| --- | --- | --- |
+| `problem-set-1/` | 6 | classes, references, copying |
+| `problem-set-2/` | 1 | associations |
+| `problem-set-3/` | 34 | inheritance hierarchies, abstract classes, polymorphism |
+| `visibility/` | 16 | access modifiers, packages, encapsulation |
+| `inheritance/` | 5 | slide exercises on overriding |
+
+They came out of the same LaTeX documents the PDFs are built from, using each listing's
+`style=customjava` or `style=customrb` to pick the language.
 
 The four earlier practicals (P1 to P4) are **not** in the tree. They were delivered as zip
 archives holding mostly generated Javadoc, `.class` files and NetBeans project files, and
